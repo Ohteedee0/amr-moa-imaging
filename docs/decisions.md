@@ -10,7 +10,7 @@ Copy of the Decision log in the project's Author Manual.
 | P3 | Main dataset | S-BIAD1851 (E. coli, brightfield) | Decided | 7 Dec 2026 |
 | D0 | Repo licence | MIT | Decided | 7 Dec 2026 |
 | D1 | Data subset | | Open | |
-| D2 | Compute | | Open | |
+| D2 | Compute | Both: Colab now + bwUniCluster 3.0 | Decided | 7 Dec 2026 |
 | D3 | Train/test split | | Open | |
 | D4 | Normalisation | | Open | |
 | D5 | Classical baseline first? | | Open | |
