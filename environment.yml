@@ -1,0 +1,32 @@
+# Conda environment for amr-moa-imaging.
+# Build it:   mamba env create -f environment.yml
+# Use it:     conda activate amr-moa
+#
+# Conda supplies Python and pip; every library below is installed with pip,
+# because PyTorch no longer publishes new versions on conda and mixing
+# conda and pip copies of the same library causes conflicts.
+#
+# PyTorch: the default PyPI wheel is CPU-only on Windows and macOS.
+# On a GPU machine (cluster) install the CUDA build of the same versions
+# from https://pytorch.org/get-started/locally/ before or after creating the env.
+name: amr-moa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # deep learning
+      - torch==2.14.1
+      - torchvision==0.29.2
+      - timm==1.0.31            # pretrained EfficientNet-B0
+      # data and classical ML
+      - numpy==2.5.5
+      - pandas==3.1.2
+      - scikit-learn==1.9.1
+      # images
+      - tifffile==2026.11.26
+      - scikit-image==0.26.0
+      - matplotlib==3.11.2
+      # notebooks (for notebooks/ exploration)
+      - jupyterlab==4.6.7
